@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 248 250 252;
+    --foreground: 15 23 42;
+    --card: 255 255 255;
+    --border: 226 232 240;
+  }
+
+  .dark {
+    --background: 9 14 26;
+    --foreground: 241 245 249;
+    --card: 15 23 42;
+    --border: 30 41 59;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-[#090e1a] dark:text-slate-100;
+  }
+}
+
+.gradient-hero {
+  background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.14), transparent 45%),
+    radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.12), transparent 45%);
+}
